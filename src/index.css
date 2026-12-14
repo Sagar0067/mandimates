@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-leaf-50: #f3faf4;
+  --color-leaf-100: #e4f4e7;
+  --color-leaf-200: #c6e6cd;
+  --color-leaf-300: #96d2a3;
+  --color-leaf-400: #5fb574;
+  --color-leaf-500: #2e7d32;
+  --color-leaf-600: #1b7a3d;
+  --color-leaf-700: #14532d;
+  --color-leaf-800: #0f3d22;
+  --color-leaf-900: #0b2e1a;
+  --color-soil-50: #fff8ed;
+  --color-soil-500: #f59e0b;
+  --color-soil-600: #ea580c;
+  --color-ink-700: #24302a;
+  --color-ink-900: #122018;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f4f7f2;
+  color: #122018;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  border-radius: 16px;
+  z-index: 0;
+}
+
+.hero-farmer {
+  object-fit: cover;
+  object-position: 48% 12%;
+  -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 96%),
+    linear-gradient(to top, transparent 0%, #000 18%);
+  mask-image: linear-gradient(to right, #000 62%, transparent 96%),
+    linear-gradient(to top, transparent 0%, #000 18%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+.dash-farmer {
+  object-fit: cover;
+  object-position: 50% 8%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
